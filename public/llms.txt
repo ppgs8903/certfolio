@@ -1,0 +1,27 @@
+# Certfolio
+
+> Certfolio is a personal collection site showcasing completed online-course certificates, published websites, and a learning blog. Default language: English (Japanese and Chinese UI available).
+
+## Pages
+- [Home](https://ppgs8903.github.io/certfolio/): overview, highlights, featured work and blog.
+- [Certificates](https://ppgs8903.github.io/certfolio/certificates/): Tohoku University gacco ga149 "AI in Society" certificate (name masked for privacy), completed 2026-12-27, score 85%.
+- [Gallery](https://ppgs8903.github.io/certfolio/gallery/): certificate image and website showcase cards.
+- [Websites](https://ppgs8903.github.io/certfolio/websites/): POW! ARCADE, LogicOracly, PostLingo and Certfolio.
+- [Blog](https://ppgs8903.github.io/certfolio/blog/): course reviews in "website + difficulty + practice questions" format.
+- [gacco ga149 review](https://ppgs8903.github.io/certfolio/blog/gacco-ga149/): difficulty review and final-assignment answers (article in Chinese), plus a password-protected PDF of all questions and answers.
+
+- [Free Certificates](https://ppgs8903.github.io/certfolio/free-certificates/): free courses with free certificates — gacco ga151, Rikkyo DX, Tohoku MOOC series, Elements of AI, freeCodeCamp, Harvard CS50, HubSpot Academy, Google Skillshop, IBM SkillsBuild.
+
+- [Privacy Policy](https://ppgs8903.github.io/certfolio/privacy/): static site, no tracking, language cookie only.
+- [Terms of Use](https://ppgs8903.github.io/certfolio/terms/): masked certificates, encrypted downloads, external links.
+
+## Facts
+- Course: ga149, Tohoku University via gacco (JMOOC), free enrollment, 5 weeks + final assignment, pass mark 60/100, achieved 85/100.
+- This is a fully static site (TanStack Start prerendered) hosted on GitHub Pages. No tracking, no accounts.
+- Certificate images have the recipient name masked. The questions-and-answers PDF is password protected.
+
+## Related sites
+- POW! ARCADE: https://ppgs8903.github.io/pow-arcade/
+- LogicOracly: https://ppgs8903.github.io/LogicOraclyOrganizer/
+- PostLingo: https://ppgs8903.github.io/postlingo/
+- GitHub: https://github.com/ppgs8903
